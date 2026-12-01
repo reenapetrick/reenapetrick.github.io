@@ -1,5 +1,23 @@
 [
   {
+    "file": "IMG_4078.jpeg",
+    "created": 1795302942619,
+    "src": "../resources/gallery/IMG_4078.jpeg",
+    "alt": "IMG 4078"
+  },
+  {
+    "file": "IMG_3986.jpeg",
+    "created": 1794524637417,
+    "src": "../resources/gallery/IMG_3986.jpeg",
+    "alt": "IMG 3986"
+  },
+  {
+    "file": "IMG_3913.jpeg",
+    "created": 1793749584809,
+    "src": "../resources/gallery/IMG_3913.jpeg",
+    "alt": "IMG 3913"
+  },
+  {
     "file": "169A9447.JPG",
     "created": 1793268766230,
     "src": "../resources/gallery/169A9447.JPG",
@@ -364,12 +382,6 @@
     "created": 1780930648460,
     "src": "../resources/gallery/IMG_1536.jpeg",
     "alt": "IMG 1536"
-  },
-  {
-    "file": "IMG_1510.jpeg",
-    "created": 1780880241979,
-    "src": "../resources/gallery/IMG_1510.jpeg",
-    "alt": "IMG 1510"
   },
   {
     "file": "IMG_1509.jpeg",
