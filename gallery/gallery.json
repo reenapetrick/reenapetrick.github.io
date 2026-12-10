@@ -1,15 +1,45 @@
 [
   {
+    "file": "IMG_4260.jpeg",
+    "created": 1796411873148,
+    "src": "../resources/gallery/IMG_4260.jpeg",
+    "alt": "IMG 4260"
+  },
+  {
+    "file": "IMG_4194.jpeg",
+    "created": 1796068239661,
+    "src": "../resources/gallery/IMG_4194.jpeg",
+    "alt": "IMG 4194"
+  },
+  {
+    "file": "IMG_4143.jpeg",
+    "created": 1795732149452,
+    "src": "../resources/gallery/IMG_4143.jpeg",
+    "alt": "IMG 4143"
+  },
+  {
     "file": "IMG_4078.jpeg",
     "created": 1795302942619,
     "src": "../resources/gallery/IMG_4078.jpeg",
     "alt": "IMG 4078"
   },
   {
+    "file": "IMG_8824.jpeg",
+    "created": 1795151429050,
+    "src": "../resources/gallery/IMG_8824.jpeg",
+    "alt": "IMG 8824"
+  },
+  {
     "file": "IMG_3986.jpeg",
     "created": 1794524637417,
     "src": "../resources/gallery/IMG_3986.jpeg",
     "alt": "IMG 3986"
+  },
+  {
+    "file": "IMG_3973.jpeg",
+    "created": 1794353326794,
+    "src": "../resources/gallery/IMG_3973.jpeg",
+    "alt": "IMG 3973"
   },
   {
     "file": "IMG_3913.jpeg",
@@ -480,6 +510,12 @@
     "alt": "IMG 0812"
   },
   {
+    "file": "IMG_4284.JPG",
+    "created": 1778172707000,
+    "src": "../resources/gallery/IMG_4284.JPG",
+    "alt": "IMG 4284"
+  },
+  {
     "file": "IMG_4259.JPG",
     "created": 1778172439000,
     "src": "../resources/gallery/IMG_4259.JPG",
@@ -844,6 +880,12 @@
     "created": 1736988837581,
     "src": "../resources/gallery/IMG_6081.jpeg",
     "alt": "IMG 6081"
+  },
+  {
+    "file": "IMG_5902.jpeg",
+    "created": 1735525675223,
+    "src": "../resources/gallery/IMG_5902.jpeg",
+    "alt": "IMG 5902"
   },
   {
     "file": "IMG_5484.jpeg",
